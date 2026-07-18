@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Aluno</title>
+
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="CadastroAluno.css">
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="card-header">
+            <img src="Boneca.png" alt="Mascote">
+        </div>
+
+        <h2>CADASTRO DE ALUNO</h2>
+        <p>Preencha seus dados para continuar</p>
+
+        <form id="cadastroForm">
+
+            <div class="input-box">
+                <i class="fa-solid fa-user input-icon"></i>
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="NOME COMPLETO"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-envelope input-icon"></i>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="E-MAIL"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-lock input-icon"></i>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="SENHA"
+                    required>
+
+                <i class="fa-regular fa-eye toggle-password" id="togglePassword"></i>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-id-card input-icon"></i>
+                <input
+                    type="text"
+                    id="matricula"
+                    name="matricula"
+                    placeholder="MATRÍCULA"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-graduation-cap input-icon"></i>
+                <input
+                    type="text"
+                    id="curso"
+                    name="curso"
+                    placeholder="CURSO"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-school input-icon"></i>
+                <input
+                    type="text"
+                    id="serie"
+                    name="serie"
+                    placeholder="SÉRIE"
+                    required>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                CADASTRAR
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="CadastroScript.js"></script>
+
+</body>
+
+</html>

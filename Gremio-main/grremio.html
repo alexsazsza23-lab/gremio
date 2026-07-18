@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VIVA</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(180deg,#FFF3AE 0%,#FFE26D 100%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.login-container{
+    width:100%;
+    max-width:450px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* TÍTULO */
+
+.title-viva{
+    font-size:65px;
+    font-weight:900;
+    letter-spacing:4px;
+    margin-bottom:25px;
+
+    background:linear-gradient(180deg,#D89500,#A46B00);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* BOTÕES */
+
+.btn-viva{
+    width:100%;
+    height:82px;
+    border:none;
+    border-radius:999px;
+
+    background:linear-gradient(180deg,#FFD964,#F6C54A);
+
+    margin-bottom:18px;
+
+    display:flex;
+    align-items:center;
+    padding:0 18px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+}
+
+.btn-viva:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+}
+
+.icon{
+    width:54px;
+    height:54px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+}
+
+.icon img{
+    width:38px;
+    height:38px;
+    object-fit:contain;
+}
+
+.btn-content{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    margin-left:15px;
+}
+
+.btn-title{
+    color:white;
+    font-size:18px;
+    font-weight:700;
+}
+
+.btn-subtitle{
+    color:rgba(255,255,255,.9);
+    font-size:12px;
+}
+
+/* LINK */
+
+.signup-link{
+    margin-top:10px;
+    color:white;
+    font-size:18px;
+    font-weight:700;
+    text-decoration:none;
+}
+
+.signup-link:hover{
+    opacity:.8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <h1 class="title-viva">VIVA</h1>
+
+    <!-- BOTÃO 1: GRÊMIO VIVA -->
+    <button class="btn-viva"
+        onclick="window.location.href='./html/cadastro/CadastroAluno.html'">
+
+        <div class="icon">
+            <img src="https://i.postimg.cc/x1tjGSgr/estrela-cadente-removebg-preview.png">
+        </div>
+
+        <div class="btn-content">
+            <span class="btn-title">FAÇO PARTE DO GRÊMIO VIVA</span>
+            <span class="btn-subtitle">Entrar como membro</span>
+        </div>
+
+    </button>
+
+    <!-- BOTÃO 2: LOGIN EMAIL -->
+    <button class="btn-viva"
+        onclick="window.location.href='./html/login/loginAluno.html'">
+
+        <div class="icon">
+            <img src="https://i.postimg.cc/vZ7ZSVzG/gremioviva.jpg">
+        </div>
+
+        <div class="btn-content">
+            <span class="btn-title">FAÇA LOGIN COM EMAIL</span>
+            <span class="btn-subtitle">Acesse sua conta</span>
+        </div>
+
+    </button>
+
+    <!-- BOTÃO 3: CADASTRO -->
+    <a href="./html/cadastro/CadastroAluno.html" class="signup-link">
+        CADASTRO
+    </a>
+
+</div>
+
+</body>
+</html>

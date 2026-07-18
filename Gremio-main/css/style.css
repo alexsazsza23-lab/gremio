@@ -1,0 +1,162 @@
+
+ /*Paginas gerais(exceto cadastro)*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 253, 249);
+}
+.cabecalho{
+    background: linear-gradient(to bottom, #ffe263,rgb(250, 212, 0), #fdeea8);
+    padding: 20px;
+    font-family: ;
+    color:rgb(255, 236, 201);
+}
+
+nav{
+    color: rgb(255, 217, 0);
+    margin-bottom: 40px;
+
+}
+
+ul{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(22, 22, 22);
+    font-size: 20px;
+}
+nav a:hover{
+    text-decoration: none;
+    color: rgb(255, 253, 108);
+    font-size: 20px;
+    animation: pulse 1s infinite;
+}
+
+div{
+    border: solid 1px black;
+    padding: 40px;
+    border-radius:10px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+a{
+    text-align: center;
+}
+
+h3{
+    text-align: center;
+    border: solid 1px black;
+    padding: 20px;
+    border-radius: 10px;
+}
+/*Página da Agenda*/
+
+.banner-agenda{
+    background: linear-gradient(to bottom, #ffe263,rgb(250, 212, 0), #fdeea8);
+    padding: 20px;
+    color:rgb(255, 236, 201);
+    text-align: center;
+}
+
+/*Página das Informações*/
+/*Página da Midia*/
+/*Página dos Eventos*/
+
+
+
+
+/*Administração de midias*/
+/* Seção principal */
+#admMidia{
+    max-width:900px;
+    margin:0 auto;
+    padding:30px;
+}
+
+/* Cabeçalho */
+#admMidia header{
+    margin-bottom:30px;
+}
+
+#admMidia h2{
+    margin-bottom:10px;
+}
+
+#admMidia p{
+    margin:0;
+}
+
+/* Container */
+.form-container{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.form-container h4{
+    margin-bottom:10px;
+}
+
+/* Formulário */
+.form-container form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Campos */
+.campo{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+/* Labels */
+.campo label{
+    font-weight:600;
+}
+
+/* Inputs */
+.campo input[type="text"]{
+    padding:10px;
+}
+
+.campo input[type="file"]{
+    padding:5px 0;
+}
+
+/* Botões */
+.campo button{
+    width:fit-content;
+    padding:8px 16px;
+    cursor:pointer;
+}
+
+/* Responsividade */
+@media(max-width:768px){
+    #admMidia{
+        padding:20px;
+    }
+
+    .campo button{
+        width:100%;
+    }
+}
+
+
+/*Administração de informacões*/
+/*Administração de eventos*/
+/*Administração da agenda*/

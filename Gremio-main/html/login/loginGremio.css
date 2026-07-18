@@ -1,0 +1,135 @@
+/* Zerando padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #FCE86C; /* Fundo amarelo da página */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Alinhamento do Título, Boneca e Card */
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Nome VIVA grande no topo */
+.main-title {
+    font-size: 4rem;
+    font-weight: 900;
+    color: #F4C447;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+/* Tamanho da Mascote */
+.mascote-container {
+    width: 160px;
+    height: 160px;
+    margin-bottom: -45px; /* Faz ela sentar em cima do card */
+    z-index: 5;
+}
+
+.mascote-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Card Branco Arredondado */
+.container-login {
+    background-color: #FFFFFF;
+    width: 100%;
+    border-radius: 30px;
+    padding: 60px 30px 35px 30px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.sub-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #F4C447;
+    margin-bottom: 4px;
+}
+
+.instruction-text {
+    font-size: 0.85rem;
+    color: #F4C447;
+    margin-bottom: 25px;
+}
+
+/* Caixas de Texto (Inputs e Selects) */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input, 
+.input-group select {
+    width: 100%;
+    padding: 15px 25px;
+    border: 2px solid #FFF199; /* Borda amarela sutil */
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #A3A3A3;
+    outline: none;
+    background-color: #FFFFFF;
+    transition: border-color 0.2s;
+}
+
+.input-group input::placeholder {
+    color: #D1D1D1;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #F4C447;
+}
+
+/* Botão Entrar Amarelo */
+.btn-entrar {
+    width: 100%;
+    background-color: #F4C447;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0px 5px 15px rgba(244, 196, 71, 0.3);
+    transition: background 0.2s;
+}
+
+.btn-entrar:hover {
+    background-color: #E0B237;
+}
+
+/* Link de voltar para o Login */
+.links {
+    margin-top: 20px;
+}
+
+.links a {
+    font-size: 0.85rem;
+    color: #F4C447;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}

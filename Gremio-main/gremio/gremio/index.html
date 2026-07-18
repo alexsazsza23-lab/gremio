@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gremio ViVa</title>
+    <style>
+        /* CSS Unificado - Garante a renderização mesmo sem arquivo externo */
+        .escondido {
+            display: none !important;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            background-color: #FFE663;
+        }
+
+        /* Tela Portal Baseada na sua Imagem */
+        .tela-portal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: #FFE663;
+            background-image: url('https://i.postimg.cc/pdcqfZ0F/estrelado.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .titulo-viva {
+            color: #FFAE00;
+            font-size: 5rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 0px #FFF;
+            margin: 0 0 10px 0;
+        }
+
+        .circulo-boneca {
+            width: 220px;
+            height: 220px;
+            background-color: #FFFDE4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+
+        .circulo-boneca img {
+            width: 90%;
+            height: 90%;
+            object-fit: contain;
+        }
+
+        .btn-portal {
+            width: 85%;
+            max-width: 320px;
+            background-color: #FFAE00;
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+
+        .btn-portal:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+
+<div id="tela-portal-boasvindas" class="tela-portal">
+    <h1 class="titulo-viva">VIVA</h1>
+    
+    <div class="circulo-boneca">
+        <img src="https://i.postimg.cc/pdcqfZ0F/estrelado.jpg" alt="Boneca Estrela">
+    </div>
+
+    <a href="/html/login/loginAluno.html" class="btn-portal">
+        ✉️ Faça Login com Email
+    </a>
+
+    <a href="/html/login/loginGremio.html" class="btn-portal">
+        🌻 Faça parte do Grêmio Viva
+    </a>
+</div>
+
+<section id="inicio">
+    <header class="cabecalho">
+        <h1 style="color: #FFAE00; font-family: sans-serif; padding: 20px;">Grêmio VIVA</h1>
+     </header>
+
+    <div id="bloco-boas-vindas" class="escondido">
+        <button onclick="fazerLogout()">Sair</button>
+    </div>
+
+    <nav style="padding: 20px;">
+        <ul id="menu-navegacao" class="escondido" style="list-style: none; display: flex; gap: 15px;">
+            <li><a href="/html/paginas/eventos.html">Eventos</a></li>
+            <li><a href="/html/paginas/midia.html">Mídia</a></li>
+            <li><a href="/html/paginas/agenda.html">Agenda</a></li>
+            <li><a href="/html/paginas/informacao.html">Informação</a></li>
+        </ul>
+    </nav>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const logado = localStorage.getItem("gremioViva_logado");
+        const telaPortal = document.getElementById("tela-portal-boasvindas");
+        const menu = document.getElementById("menu-navegacao");
+
+        if (logado === "true") {
+            if (telaPortal) telaPortal.classList.add("escondido");
+            if (menu) menu.classList.remove("escondido");
+        }
+    });
+
+    function fazerLogout() {
+        localStorage.removeItem("gremioViva_logado");
+        window.location.reload();
+    }
+</script>
+</body>
+</html>

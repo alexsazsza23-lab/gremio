@@ -1,0 +1,124 @@
+body{
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(180deg,#FFF1A6 0%,#FFE57A 100%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Poppins',sans-serif;
+}
+
+.login-card{
+    width:420px;
+    padding:35px 30px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.avatar-container{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(8px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    margin-bottom:35px;
+}
+
+.avatar-container img{
+    width:85%;
+    height:auto;
+}
+
+.btn-viva{
+    width:100%;
+    height:76px;
+    border:none;
+    border-radius:999px;
+    margin-bottom:18px;
+
+    background:linear-gradient(
+        180deg,
+        #FFD968,
+        #F6C54A
+    );
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    padding:0 22px;
+
+    color:white;
+    font-size:20px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,.08);
+}
+
+.btn-viva:hover{
+    transform:translateY(-2px);
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.12);
+}
+
+.btn-icon{
+    width:54px;
+    height:54px;
+    border-radius:50%;
+    background:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+}
+
+.btn-icon img{
+    width:34px;
+    height:34px;
+    object-fit:contain;
+}
+
+.btn-text{
+    flex:1;
+    text-align:left;
+}
+
+.btn-title{
+    display:block;
+    font-size:19px;
+    font-weight:700;
+    line-height:1.1;
+}
+
+.btn-sub{
+    display:block;
+    font-size:12px;
+    opacity:.9;
+    margin-top:2px;
+}
+
+.create-account{
+    margin-top:10px;
+    color:#ffffff;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:700;
+}
+
+.create-account:hover{
+    opacity:.85;
+}

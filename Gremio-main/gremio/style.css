@@ -1,0 +1,121 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CABEÇALHO */
+.cabecalho{
+    background: linear-gradient(to bottom, #fae170, #ffeb93);
+    padding: 20px;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(22, 22, 22);
+    font-size: 20px;
+}
+
+nav a:hover{
+    color: rgb(255, 253, 108);
+    animation: pulse 1s infinite;
+}
+
+/* ANIMAÇÃO QUE ESTAVA FALTANDO */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* CONTAINER (ANTES ERA div GLOBAL — AGORA NÃO QUEBRA TUDO) */
+.container{
+    border: solid 1px black;
+    padding: 40px;
+    border-radius:10px;
+}
+
+/* TEXTOS */
+h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+h3{
+    text-align: center;
+    border: solid 1px black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+a{
+    text-align: center;
+}
+
+/* ADM MIDIA */
+#admMidia{
+    max-width:900px;
+    margin:0 auto;
+    padding:30px;
+}
+
+#admMidia header{
+    margin-bottom:30px;
+}
+
+#admMidia h2{
+    margin-bottom:10px;
+}
+
+.form-container{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.form-container form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.campo{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.campo label{
+    font-weight:600;
+}
+
+.campo input[type="text"]{
+    padding:10px;
+}
+
+.campo input[type="file"]{
+    padding:5px 0;
+}
+
+.campo button{
+    width:fit-content;
+    padding:8px 16px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+    #admMidia{
+        padding:20px;
+    }
+
+    .campo button{
+        width:100%;
+    }
+}

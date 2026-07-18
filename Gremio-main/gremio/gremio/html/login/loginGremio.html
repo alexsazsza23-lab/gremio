@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login do Grêmio</title>
+    <link rel="stylesheet" href="loginGremio.css">
+</head>
+
+<body>
+<div class="container-login">
+
+    <h1>Login do Grêmio</h1>
+
+    <label>Nome Completo:</label>
+    <input type="text" id="nomeCompleto">
+
+    <label>E-mail:</label>
+    <input type="email" id="email">
+
+    <label>Senha:</label>
+    <input type="password" id="senha">
+
+    <!-- ✔ CARGO COM OPÇÕES (AQUI ESTÁ O QUE VOCÊ QUERIA) -->
+    <label>Cargo:</label>
+    <select id="cargo">
+        <option value="" selected disabled>Selecione o cargo</option>
+        <option value="presidente">Presidente</option>
+        <option value="vice-presidente">Vice-presidente</option>
+        <option value="secretario-geral">Secretário-Geral</option>
+        <option value="tesoureiro">Tesoureiro</option>
+    </select>
+
+    <button onclick="loginGremio()">Entrar</button>
+
+    <!-- ✔ LINK EMBAIXO -->
+    <p>
+        <a href="../login/loginAluno.html">*Sou Estudante*</a>
+    </p>
+
+</div>
+
+<script src="../../js/CadastroScript.js"></script>
+</body>
+</html>

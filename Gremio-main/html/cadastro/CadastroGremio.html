@@ -1,0 +1,50 @@
+<body>
+
+<div class="card">
+
+    <div class="card-header">
+        <img src="https://i.postimg.cc/FRZn77fb/boneca.png" alt="Mascote Grêmio Viva">
+    </div>
+
+    <h2>CADASTRO DO GRÊMIO</h2>
+    <p>Cadastre o seu grêmio estudantil</p>
+
+    <form id="cadastroForm">
+
+        <div class="input-box">
+            <i class="fa-solid fa-school input-icon"></i>
+            <input type="text" id="nomeGremio" placeholder="NOME DO GRÊMIO" required>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-user input-icon"></i>
+            <input type="text" id="presidente" placeholder="PRESIDENTE" required>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-envelope input-icon"></i>
+            <input type="email" id="email" placeholder="E-MAIL" required>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-lock input-icon"></i>
+            <input type="password" id="password" placeholder="SENHA" required>
+            <i class="fa-regular fa-eye toggle-password" id="togglePassword"></i>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-building-columns input-icon"></i>
+            <input type="text" id="escola" placeholder="ESCOLA" required>
+        </div>
+
+        <button type="submit" class="btn-submit">
+            CADASTRAR
+        </button>
+
+    </form>
+
+</div>
+
+<script src="CadastroGremioScript.js"></script>
+
+</body>

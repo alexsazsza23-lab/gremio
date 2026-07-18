@@ -1,0 +1,102 @@
+/* --- TELA PORTAL / BOAS-VINDAS --- */
+
+/* Garante que o fundo da página inteira continue amarelo */
+body {
+    background-color: #FCE86C;
+}
+
+/* Container principal da tela do portal */
+.tela-portal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto; /* Centraliza na tela */
+}
+
+/* Container para agrupar e sobrepor o círculo e o texto */
+.container-viva-circulo {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px; /* Espaço antes de começarem os botões */
+    width: 100%;
+}
+
+/* O Círculo Branco com a boneca dentro */
+.circulo-boneca {
+    width: 180px;               
+    height: 180px;
+    background-color: #FFFFFF;  /* Fundo branco */
+    border-radius: 50%;         /* Perfeitamente redondo */
+    overflow: hidden;           /* Recorta a foto para dentro do círculo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1); /* Sombra projetada para baixo */
+}
+
+/* Foto da boneca encaixada */
+.boneca-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          
+}
+
+/* O "VIVA" grande posicionado EM CIMA do círculo */
+.titulo-viva {
+    position: absolute;         /* Flutua por cima */
+    font-size: 5rem;            
+    font-weight: 900;           /* Bem grosso */
+    color: #F4C447;             /* Amarelo escuro idêntico ao padrão */
+    letter-spacing: 3px;
+    margin: 0;
+    pointer-events: none;       
+    /* Sombra branca para separar o texto amarelo do fundo branco do círculo */
+    text-shadow: 
+        -2px -2px 0 #FFF,  
+         2px -2px 0 #FFF,
+        -2px  2px 0 #FFF,
+         2px  2px 0 #FFF,
+         0px  4px 10px rgba(0,0,0,0.15);
+}
+
+/* Estilização dos Dois Botões (Amarelos com Texto Branco, como na sua foto!) */
+.btn-portal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;                  
+    width: 100%;
+    padding: 16px 25px;
+    background-color: #F4C447;  /* Fundo Amarelo */
+    color: #FFFFFF;             /* Texto Branco */
+    border: none;               /* Sem bordas aparentes */
+    border-radius: 40px;        /* Bem arredondado como na foto */
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;  /* Força o texto a ficar em MAIÚSCULO */
+    text-decoration: none;      
+    margin-bottom: 18px;        
+    box-shadow: 0px 5px 15px rgba(244, 196, 71, 0.3);
+    transition: all 0.2s ease;
+}
+
+/* Imagens/Ícones dentro do botão (Caso use tags <img> no lugar de emojis) */
+.btn-portal img {
+    height: 24px;
+    width: auto;
+}
+
+/* Efeito Hover ao passar o mouse */
+.btn-portal:hover {
+    background-color: #E0B237;  /* Escurece levemente o amarelo */
+    transform: translateY(-2px);
+    box-shadow: 0px 8px 20px rgba(244, 196, 71, 0.4);
+}
+
+.btn-portal:active {
+    transform: translateY(0);
+}
